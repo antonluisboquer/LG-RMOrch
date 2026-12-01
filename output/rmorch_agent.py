@@ -504,7 +504,7 @@ def create_agent():
     middleware_stack.append(WorkflowGuardMiddleware())
 
     agent = create_deep_agent(
-        model="claude-sonnet-4-5",
+        model="claude-sonnet-5-5",
         tools=all_tools,
         system_prompt=system_prompt,
         middleware=tuple(middleware_stack),

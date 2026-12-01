@@ -2,7 +2,7 @@
   "agent": {
     "name": "RMOrch",
     "version": "1.0.0",
-    "model": "claude-sonnet-4-5"
+    "model": "claude-sonnet-5-5"
   },
   "step_order": [
     "STEP_00",
